@@ -15,7 +15,7 @@ You can view the live website here: [**Live Preview**](https://elslmawy.github.i
 * **HTML5:** Semantic structure.
 * **CSS3:** Custom properties, Flexbox (for specific sections), and Media Queries.
 * **Font Awesome:** For crisp, scalable icons.
-* **Google Fonts:** Integrated "Inter" and "Public Sans" for a modern look.
+* **Google Fonts:** Integrated "Exo" and "Public Sans" for a modern look.
 
 
 
